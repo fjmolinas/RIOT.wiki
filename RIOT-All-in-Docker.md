@@ -15,7 +15,7 @@ Requirement:
 
 * clone RIOT repo:
 ```Shell
-git clone  https://github.com/
+git clone  https://github.com/RIOT-OS/RIOT
 ```
 
 ###### Docker Commands
@@ -45,7 +45,7 @@ An new docker image has been created from the base DOCKER image for riot. It inc
 
 * clone RIOT repo:
 ```Shell
-git clone  https://github.com/
+git clone  https://github.com/RIOT-OS/RIOT
 ```
 
 ###### Docker Commands
