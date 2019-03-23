@@ -89,11 +89,11 @@ git clone  https://github.com/
 
 * Flash the code:
 
-`docker run --rm -i -t --privileged --device=/dev/bus/usb -v $(pwd):/data/riotbuild riot/riotbuildv2 make flash`
+`docker run --rm -i -t --privileged -v $(pwd):/data/riotbuild riot/riotbuildv2 make flash`
 
 * Open serial terminal:
 
-`docker run --rm -i -t --privileged --device=/dev/bus/usb -v $(pwd):/data/riotbuild riot/riotbuildv2 make term`
+`docker run --rm -i -t --privileged -v $(pwd):/data/riotbuild riot/riotbuildv2 make term`
 
 #### 3 . Regular Setup using install script (works for linux)
 
