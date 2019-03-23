@@ -34,7 +34,7 @@ git clone  https://github.com/
 
 ##### 2. 1 Flashing and Building with Docker (Openocd Included)
 
-An new docker image has been created from the base DOCKER image for riot. It includes openocd so you can flash your devices from the docker container.
+An new docker image has been created from the base DOCKER image for riot. It includes openocd so you can flash your devices from the docker container. It is not yet published son you would have to build it from this [Dockerfile](https://github.com/RIOT-OS/riotdocker/pull/69).
 
 * Requirements
 
@@ -61,3 +61,6 @@ git clone  https://github.com/
 * Open serial terminal:
 
 `docker run --rm -i -t --privileged -v $(pwd):/data/riotbuild riot/riotbuildv2 make term`
+
+NOTE: You can also integrate it into RIOT makefile build system by using this (WIP) [PR](https://github.com/RIOT-OS/RIOT/pull/11220). It works for ubuntu but is still a WIP.
+
