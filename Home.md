@@ -59,11 +59,11 @@ git clone  https://github.com/
 
 * Flash the code:
 
-`docker run --rm -i -t --privileged --device=/dev/bus/usb -v $(pwd):/data/riotbuild riot/riotbuild make flash`
+`docker run --rm -i -t --privileged -v $(pwd):/data/riotbuild riot/riotbuild make flash`
 
 * Open serial terminal:
 
-`docker run --rm -i -t --privileged --device=/dev/bus/usb -v $(pwd):/data/riotbuild riot/riotbuild make term`
+`docker run --rm -i -t --privileged -v $(pwd):/data/riotbuild riot/riotbuild make term`
 
 ##### 2. 1 Flashing and Building with Docker (Openocd Included)
 
